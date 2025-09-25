@@ -1,0 +1,481 @@
+/* 重置样式和基础设置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* 颜色变量 */
+    --primary-color: #6366f1;
+    --primary-dark: #4f46e5;
+    --secondary-color: #f8fafc;
+    --accent-color: #06b6d4;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --text-light: #94a3b8;
+    --background-white: #ffffff;
+    --background-gray: #f8fafc;
+    --border-color: #e2e8f0;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    
+    /* 字体 */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* 间距 */
+    --container-padding: 0 1.5rem;
+    --section-padding: 5rem 0;
+    
+    /* 断点 */
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* 容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--container-padding);
+}
+
+/* 主页面布局 */
+main {
+    min-height: 100vh;
+    background: linear-gradient(180deg, rgba(192, 170, 255, 0.30) 0%, #FFF 50%, #FFF 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* 顶部区域 - logo */
+.top-section {
+    margin-bottom: 30px;
+}
+
+/* Logo 容器 */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Logo 文字容器 */
+.logo-text {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    flex-wrap: wrap;
+}
+
+/* 字母样式 */
+.letter {
+    height: 32px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* 特殊字母的高度调整 */
+.letter:first-child {
+    /* S - 大写 */
+    height: 36px;
+}
+
+.letter:nth-child(2) {
+    /* a */
+    height: 24px;
+}
+
+.letter:nth-child(3) {
+    /* l */
+    height: 32px;
+}
+
+.letter:nth-child(4) {
+    /* i */
+    height: 32px;
+}
+
+.letter:nth-child(5) {
+    /* s - 小写 */
+    height: 24px;
+}
+
+.letter:nth-child(6) {
+    /* b */
+    height: 32px;
+}
+
+.letter:nth-child(7) {
+    /* u */
+    height: 24px;
+}
+
+.letter:nth-child(8) {
+    /* r */
+    height: 24px;
+}
+
+.letter:nth-child(9) {
+    /* y */
+    height: 32px;
+    transform: translateY(6px);
+    margin-bottom: -2px;
+}
+
+/* Plus 符号容器 */
+.logo-plus {
+    display: flex;
+    align-items: center;
+    margin-left: -25px;  /* 向左移动 */
+    transform: translateY(-25px);  /* 向上移动 */
+}
+
+.logo-plus svg {
+    height: 24px;
+    width: auto;
+}
+
+/* 内容区域 */
+.content-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 注册表单容器 */
+.signup-container {
+    width: 525px;
+    height: 600px;
+    flex-shrink: 0;
+    margin: 0 auto;
+    padding: 18px;
+    border-radius: 24px;
+    background: #FFF;
+    box-shadow: 0 4px 35px 0 rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* 表单标题 */
+.signup-heading {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.heading-text {
+    color: #342460;
+    text-align: center;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    margin: 0;
+}
+
+.heading-highlight {
+    color: #997DD4;
+    text-align: center;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 28px;
+    margin: 0;
+}
+
+/* 表单样式 */
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.form-group label {
+    color: #342460;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    padding: 8px;
+    border: 2px solid #E5E7EB;
+    border-radius: 6px;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 12px;
+    background: #FFF;
+    transition: border-color 0.3s ease;
+}
+
+/* 下拉菜单箭头位置调整 */
+.form-group select {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+    padding-right: 5px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #997DD4;
+}
+
+.form-group input::placeholder {
+    color: #9CA3AF;
+}
+
+/* 复选框样式 */
+.checkbox-group {
+    flex-direction: row !important;
+    align-items: center;
+    gap: 6px !important;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: #342460;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 12px;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* 提交按钮 */
+.subscribe-btn {
+    padding: 10px 20px;
+    background: #997DD4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 8px;
+}
+
+.subscribe-btn:hover {
+    background: #8A6BC8;
+}
+
+.subscribe-btn:active {
+    transform: translateY(1px);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    main {
+        padding: 10px;
+    }
+    
+    .top-section {
+        margin-bottom: 20px;
+    }
+    
+    .logo-container {
+        gap: 12px;
+    }
+    
+    .logo-text {
+        gap: 5px;
+        justify-content: center;
+    }
+    
+    .letter {
+        height: 28px;
+    }
+    
+    .letter:first-child {
+        height: 32px;
+    }
+    
+    .letter:nth-child(2),
+    .letter:nth-child(5),
+    .letter:nth-child(7),
+    .letter:nth-child(8) {
+        height: 22px;
+    }
+    
+    .letter:nth-child(9) {
+        /* y - 平板端调整 */
+        transform: translateY(5px);
+        margin-bottom: -2px;
+    }
+    
+    .logo-plus {
+        margin-left: -20px;  /* 平板端向左移动 */
+        transform: translateY(-20px);  /* 平板端向上移动 */
+    }
+    
+    .logo-plus svg {
+        height: 20px;
+    }
+    
+    /* 表单响应式 - 平板端 */
+    .signup-container {
+        width: 90%;
+        max-width: 420px;
+        height: auto;
+        min-height: 450px;
+        padding: 16px;
+    }
+    
+    .heading-text,
+    .heading-highlight {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    
+    .signup-heading {
+        margin-bottom: 12px;
+    }
+    
+    .signup-form {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --container-padding: 0 1rem;
+    }
+    
+    .top-section {
+        height: 10vh;
+        padding: 5px 0;
+    }
+    
+    .bottom-section {
+        height: 90vh;
+        padding: 5px 0;
+    }
+    
+    .logo-container {
+        gap: 8px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .logo-text {
+        gap: 2px;
+    }
+    
+    .letter {
+        height: 28px;
+    }
+    
+    .letter:first-child {
+        height: 32px;
+    }
+    
+    .letter:nth-child(2),
+    .letter:nth-child(5),
+    .letter:nth-child(7),
+    .letter:nth-child(8) {
+        height: 21px;
+    }
+    
+    .letter:nth-child(9) {
+        /* y - 手机端调整 */
+        transform: translateY(4px);
+        margin-bottom: -5px;
+    }
+    
+    .logo-plus {
+        margin-left: 0;
+        margin-top: 8px;
+        transform: translateY(-4px);  /* 手机端向上移动 */
+    }
+    
+    .logo-plus svg {
+        height: 21px;
+    }
+    
+    /* 表单响应式 - 手机端 */
+    .signup-container {
+        width: 95%;
+        max-width: 320px;
+        height: auto;
+        min-height: 400px;
+        padding: 14px;
+    }
+    
+    .heading-text,
+    .heading-highlight {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    
+    .signup-heading {
+        margin-bottom: 12px;
+    }
+    
+    .signup-form {
+        gap: 8px;
+    }
+    
+    .form-group input,
+    .form-group select {
+        padding: 8px;
+        font-size: 11px;
+    }
+    
+    .form-group label {
+        font-size: 11px;
+    }
+    
+    .subscribe-btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+    
+    .checkbox-label {
+        font-size: 11px;
+    }
+}
